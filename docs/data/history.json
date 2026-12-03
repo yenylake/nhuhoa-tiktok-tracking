@@ -2850,5 +2850,61 @@
    "hearts": 896,
    "videos": 39
   }
+ },
+ "2026-12-03": {
+  "Truyền thông MKT": {
+   "followers": 42,
+   "following": 70,
+   "hearts": 609,
+   "videos": 37
+  },
+  "Sales tư vấn": {
+   "followers": 59,
+   "following": 140,
+   "hearts": 851,
+   "videos": 25
+  },
+  "Telesales": {
+   "followers": 34,
+   "following": 45,
+   "hearts": 447,
+   "videos": 26
+  },
+  "Phòng Mổ": {
+   "followers": 62,
+   "following": 70,
+   "hearts": 1376,
+   "videos": 44
+  },
+  "CSKH": {
+   "followers": 33,
+   "following": 14,
+   "hearts": 30,
+   "videos": 3
+  },
+  "Partnership": {
+   "followers": 29,
+   "following": 17,
+   "hearts": 259,
+   "videos": 15
+  },
+  "Da liễu": {
+   "followers": 53,
+   "following": 69,
+   "hearts": 726,
+   "videos": 35
+  },
+  "Kế toán": {
+   "followers": 98,
+   "following": 67,
+   "hearts": 3020,
+   "videos": 32
+  },
+  "HR": {
+   "followers": 43,
+   "following": 18,
+   "hearts": 923,
+   "videos": 40
+  }
  }
 }
