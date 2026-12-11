@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T20:06:02.549Z",
+ "updatedAt": "2026-12-11T20:57:17.070Z",
  "period": "",
  "dates": [
   {
@@ -128,7 +128,7 @@
    },
    "handle": "khu.t.tr.nh",
    "url": "https://www.tiktok.com/@khu.t.tr.nh",
-   "status": "ok",
+   "status": "stale",
    "profile": {
     "handle": "khu.t.tr.nh",
     "nickname": "Khu tự trị Như Hoa",
@@ -175,7 +175,7 @@
    },
    "handle": "salesotsoat",
    "url": "https://www.tiktok.com/@salesotsoat",
-   "status": "ok",
+   "status": "stale",
    "profile": {
     "handle": "salesotsoat",
     "nickname": "Sale Sột Soạt",
@@ -222,7 +222,7 @@
    },
    "handle": "nh.hoa.c.g",
    "url": "https://www.tiktok.com/@nh.hoa.c.g",
-   "status": "ok",
+   "status": "stale",
    "profile": {
     "handle": "nh.hoa.c.g",
     "nickname": "Thu Lan (Thẩm mỹ Như Hoa )",
@@ -269,7 +269,7 @@
    },
    "handle": "v.khun.club",
    "url": "https://www.tiktok.com/@v.khun.club",
-   "status": "ok",
+   "status": "stale",
    "profile": {
     "handle": "v.khun.club",
     "nickname": "Vô khuẩn club",
@@ -316,7 +316,7 @@
    },
    "handle": "dilamcogivuiiiiiiii",
    "url": "https://www.tiktok.com/@dilamcogivuiiiiiiii",
-   "status": "ok",
+   "status": "stale",
    "profile": {
     "handle": "dilamcogivuiiiiiiii",
     "nickname": "Đi Làm Có Gì Vui",
@@ -363,7 +363,7 @@
    },
    "handle": "nhapatdilam1",
    "url": "https://www.tiktok.com/@nhapatdilam1",
-   "status": "ok",
+   "status": "stale",
    "profile": {
     "handle": "nhapatdilam1",
     "nickname": "Nhà Pát Đi Làm",
@@ -410,7 +410,7 @@
    },
    "handle": null,
    "url": null,
-   "status": "not-found",
+   "status": "error",
    "profile": null
   },
   {
@@ -445,7 +445,7 @@
    },
    "handle": "hi.ch.em.da.d",
    "url": "https://www.tiktok.com/@hi.ch.em.da.d",
-   "status": "ok",
+   "status": "stale",
    "profile": {
     "handle": "hi.ch.em.da.d",
     "nickname": "Hội chị em da dẻ",
@@ -492,7 +492,7 @@
    },
    "handle": "kenhanhuhoa",
    "url": "https://www.tiktok.com/@kenhanhuhoa",
-   "status": "ok",
+   "status": "stale",
    "profile": {
     "handle": "kenhanhuhoa",
     "nickname": "Bốn cô cân sổ",
@@ -539,7 +539,7 @@
    },
    "handle": "tuyendung.nhuhoa",
    "url": "https://www.tiktok.com/@tuyendung.nhuhoa",
-   "status": "ok",
+   "status": "stale",
    "profile": {
     "handle": "tuyendung.nhuhoa",
     "nickname": "Life of Như Hoa",
